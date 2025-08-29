@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Khushi Gurung Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/Favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/Favicon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../assets/images/logo.png" alt="Khushi Gurung Logo" class="navbar-logo me-2">
+                Khushi Gurung
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section javascript-hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold text-white mb-4">
+                        <i class="fab fa-js me-3"></i>JavaScript
+                    </h1>
+                    <h2 class="h3 text-light mb-4">Dynamic Web Programming Language</h2>
+                    <p class="lead text-light mb-5">
+                        Add intelligence and interactivity to your websites. Learn how JavaScript transforms 
+                        static HTML into dynamic, responsive web applications.
+                    </p>
+                    <a href="#content" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-down me-2"></i>Learn JavaScript
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="content" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="content-card">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fab fa-js me-3 text-warning"></i>
+                            What is JavaScript?
+                        </h2>
+                        
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-book text-primary me-2"></i>Definition & Purpose</h3>
+                            <p class="lead">
+                                <strong>JavaScript</strong> is a high-level, interpreted programming language that adds interactivity, 
+                                dynamic behavior, and complex functionality to websites. It's one of the three core technologies 
+                                of the web alongside HTML and CSS.
+                            </p>
+                            
+                            <div class="key-points">
+                                <h4>Key Characteristics:</h4>
+                                <ul>
+                                    <li><strong>Client-Side:</strong> Runs in the user's web browser</li>
+                                    <li><strong>Event-Driven:</strong> Responds to user actions and browser events</li>
+                                    <li><strong>Dynamic:</strong> Can modify HTML and CSS in real-time</li>
+                                    <li><strong>Object-Oriented:</strong> Supports modern programming paradigms</li>
+                                    <li><strong>Universal:</strong> Works on all modern browsers and devices</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-cogs text-success me-2"></i>How JavaScript Works</h3>
+                            <p>
+                                JavaScript works by executing code in the browser's JavaScript engine. It can manipulate the 
+                                Document Object Model (DOM), handle user interactions, make network requests, and create 
+                                dynamic content without reloading the page.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>JavaScript Execution Flow:</h4>
+                                <pre><code>// 1. HTML loads and creates DOM
+// 2. JavaScript loads and executes
+// 3. JavaScript can modify DOM
+// 4. User interactions trigger JavaScript functions
+// 5. JavaScript updates page content dynamically</code></pre>
+                                
+                                <h4>Basic JavaScript Structure:</h4>
+                                <pre><code>// Variables and data types
+let name = "Khushi";           // String
+let age = 25;                  // Number
+let isStudent = true;          // Boolean
+let skills = ["HTML", "CSS", "JS"];  // Array
+
+// Functions
+function greetUser(userName) {
+    return "Hello, " + userName + "!";
+}
+
+// Function call
+let message = greetUser(name);
+console.log(message);  // Output: "Hello, Khushi!"</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>JavaScript Components:</h5>
+                                    <ul>
+                                        <li><strong>Variables:</strong> Store data using `let`, `const`, or `var`</li>
+                                        <li><strong>Functions:</strong> Reusable blocks of code</li>
+                                        <li><strong>Data Types:</strong> String, Number, Boolean, Array, Object</li>
+                                        <li><strong>Console:</strong> Output and debug information</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-code text-info me-2"></i>DOM Manipulation & Event Handling</h3>
+                            <p>
+                                The <strong>Document Object Model (DOM)</strong> is a programming interface for HTML documents. 
+                                JavaScript can access and modify the DOM to create dynamic, interactive web pages.
+                            </p>
+                            
+                            <div class="theory-section mb-4">
+                                <h4><i class="fas fa-info-circle text-primary me-2"></i>DOM Tree Structure</h4>
+                                <p>
+                                    The DOM represents an HTML document as a tree structure where each HTML element is a node:
+                                </p>
+                                
+                                <div class="key-points">
+                                    <h5>DOM Node Types:</h5>
+                                    <ul>
+                                        <li><strong>Element Node:</strong> HTML elements like &lt;div&gt;, &lt;p&gt;, &lt;h1&gt;</li>
+                                        <li><strong>Text Node:</strong> Text content within elements</li>
+                                        <li><strong>Attribute Node:</strong> HTML attributes like class, id, src</li>
+                                        <li><strong>Comment Node:</strong> HTML comments</li>
+                                        <li><strong>Document Node:</strong> The root node representing the entire document</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="example-box">
+                                    <h5>DOM Tree Visualization:</h5>
+                                    <pre><code>document (root)
+├── html
+│   ├── head
+│   │   ├── title
+│   │   └── meta
+│   └── body
+│       ├── header
+│       │   └── h1
+│       ├── main
+│       │   ├── p
+│       │   └── div
+│       └── footer
+│           └── p</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="theory-section mb-4">
+                                <h4><i class="fas fa-mouse-pointer text-success me-2"></i>Event Handling Fundamentals</h4>
+                                <p>
+                                    JavaScript events are actions that occur when users interact with web pages:
+                                </p>
+                                
+                                <div class="key-points">
+                                    <h5>Common Event Types:</h5>
+                                    <ul>
+                                        <li><strong>Mouse Events:</strong> click, dblclick, mouseover, mouseout, mousedown, mouseup</li>
+                                        <li><strong>Keyboard Events:</strong> keydown, keyup, keypress</li>
+                                        <li><strong>Form Events:</strong> submit, change, focus, blur, input</li>
+                                        <li><strong>Document Events:</strong> DOMContentLoaded, load, unload</li>
+                                        <li><strong>Touch Events:</strong> touchstart, touchmove, touchend (mobile)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="example-box">
+                                <h4>DOM Selection Methods:</h4>
+                                <pre><code>// Select elements by ID
+let element = document.getElementById("myElement");
+
+// Select elements by class
+let elements = document.getElementsByClassName("myClass");
+
+// Select elements by tag name
+let paragraphs = document.getElementsByTagName("p");
+
+// Modern selector methods
+let element = document.querySelector(".myClass");
+let elements = document.querySelectorAll(".myClass");</code></pre>
+                                
+                                <h4>DOM Modification:</h4>
+                                <pre><code>// Change content
+element.innerHTML = "New content";
+element.textContent = "Plain text content";
+
+// Modify attributes
+element.setAttribute("class", "newClass");
+element.classList.add("highlight");
+element.classList.remove("oldClass");
+
+// Create new elements
+let newDiv = document.createElement("div");
+newDiv.textContent = "New element";
+document.body.appendChild(newDiv);
+
+// Remove elements
+element.remove();
+element.parentNode.removeChild(element);</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>DOM Benefits:</h5>
+                                    <ul>
+                                        <li><strong>Dynamic Content:</strong> Update page content without reloading</li>
+                                        <li><strong>User Interaction:</strong> Respond to clicks, forms, and other events</li>
+                                        <li><strong>Real-time Updates:</strong> Modify page appearance instantly</li>
+                                        <li><strong>Interactive Forms:</strong> Validate input and provide feedback</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-clock text-warning me-2"></i>Event Handling</h3>
+                            <p>
+                                <strong>Event handling</strong> allows JavaScript to respond to user actions and browser events. 
+                                This is what makes websites interactive and responsive to user input.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Common Events:</h4>
+                                <pre><code>// Mouse events
+element.addEventListener("click", function() {
+    console.log("Element clicked!");
+});
+
+element.addEventListener("mouseover", function() {
+    this.style.backgroundColor = "yellow";
+});
+
+element.addEventListener("mouseout", function() {
+    this.style.backgroundColor = "white";
+});
+
+// Form events
+form.addEventListener("submit", function(e) {
+    e.preventDefault();  // Prevent form submission
+    // Handle form data
+});
+
+input.addEventListener("input", function() {
+    console.log("Input value:", this.value);
+});
+
+// Keyboard events
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+        console.log("Enter key pressed!");
+    }
+});</code></pre>
+                                
+                                <h4>Event Object Properties:</h4>
+                                <pre><code>element.addEventListener("click", function(event) {
+    console.log("Event type:", event.type);
+    console.log("Target element:", event.target);
+    console.log("Mouse position:", event.clientX, event.clientY);
+    console.log("Key pressed:", event.key);
+});</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Event Handling Benefits:</h5>
+                                    <ul>
+                                        <li><strong>User Interaction:</strong> Respond to clicks, hovers, and keystrokes</li>
+                                        <li><strong>Form Validation:</strong> Check input before submission</li>
+                                        <li><strong>Dynamic Behavior:</strong> Change page content based on user actions</li>
+                                        <li><strong>Better UX:</strong> Provide immediate feedback to users</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-database text-primary me-2"></i>Data Storage & Management</h3>
+                            <p>
+                                JavaScript provides several ways to store and manage data, from simple variables to 
+                                browser storage and external APIs. This enables persistent user experiences and data handling.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Local Storage:</h4>
+                                <pre><code>// Save data to browser storage
+localStorage.setItem("username", "khushi");
+localStorage.setItem("theme", "dark");
+localStorage.setItem("preferences", JSON.stringify({
+    language: "en",
+    notifications: true
+}));
+
+// Retrieve data from storage
+let username = localStorage.getItem("username");
+let theme = localStorage.getItem("theme");
+let preferences = JSON.parse(localStorage.getItem("preferences"));
+
+// Remove specific data
+localStorage.removeItem("username");
+
+// Clear all data
+localStorage.clear();</code></pre>
+                                
+                                <h4>Session Storage:</h4>
+                                <pre><code>// Session storage (cleared when tab closes)
+sessionStorage.setItem("tempData", "temporary information");
+let tempData = sessionStorage.getItem("tempData");
+
+// Cookies (with expiration)
+document.cookie = "user=khushi; expires=Fri, 31 Dec 2024 23:59:59 GMT; path=/";</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Storage Benefits:</h5>
+                                    <ul>
+                                        <li><strong>User Preferences:</strong> Remember user settings and choices</li>
+                                        <li><strong>Form Data:</strong> Save draft content and form progress</li>
+                                        <li><strong>App State:</strong> Maintain application state across sessions</li>
+                                        <li><strong>Offline Capability:</strong> Work without internet connection</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-mobile-alt text-success me-2"></i>Responsive JavaScript</h3>
+                            <p>
+                                <strong>Responsive JavaScript</strong> adapts functionality to different screen sizes and devices. 
+                                This ensures that JavaScript features work optimally on all devices, from mobile phones to desktop computers.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Screen Size Detection:</h4>
+                                <pre><code>// Check screen dimensions
+function checkScreenSize() {
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+    
+    if (width >= 1200) {
+        console.log("Large Desktop");
+        enableDesktopFeatures();
+    } else if (width >= 768) {
+        console.log("Tablet");
+        enableTabletFeatures();
+    } else {
+        console.log("Mobile");
+        enableMobileFeatures();
+    }
+}
+
+// Listen for window resize
+window.addEventListener("resize", checkScreenSize);
+
+// Check on page load
+checkScreenSize();</code></pre>
+                                
+                                <h4>Device Capability Detection:</h4>
+                                <pre><code>// Check for touch support
+if ('ontouchstart' in window) {
+    console.log("Touch device detected");
+    enableTouchFeatures();
+} else {
+    console.log("Mouse device detected");
+    enableMouseFeatures();
+}
+
+// Check for specific features
+if (navigator.geolocation) {
+    console.log("Geolocation supported");
+} else {
+    console.log("Geolocation not supported");
+}</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Responsive JavaScript Benefits:</h5>
+                                    <ul>
+                                        <li><strong>Device Optimization:</strong> Features work best on each device type</li>
+                                        <li><strong>Performance:</strong> Load only necessary functionality</li>
+                                        <li><strong>User Experience:</strong> Appropriate interactions for each device</li>
+                                        <li><strong>Accessibility:</strong> Better support for different user needs</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-lightbulb text-warning me-2"></i>Why JavaScript is Important</h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-magic text-primary me-2"></i>Web Interactivity</h4>
+                                        <p>JavaScript transforms static websites into dynamic, interactive applications 
+                                        that engage users and provide rich experiences.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-mobile-alt text-success me-2"></i>Modern Web Apps</h4>
+                                        <p>JavaScript powers modern web applications like Gmail, Facebook, and Netflix, 
+                                        making it essential for professional web development.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-code text-info me-2"></i>Career Essential</h4>
+                                        <p>JavaScript is one of the most in-demand programming languages, essential for 
+                                        front-end, back-end, and full-stack development careers.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-rocket text-warning me-2"></i>Future Technology</h4>
+                                        <p>JavaScript extends beyond browsers to Node.js, React Native, and other platforms, 
+                                        making it a versatile and future-proof skill.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Examples Section -->
+    <section class="examples-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Working Examples</h2>
+            
+            <!-- DOM Manipulation Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>DOM Manipulation Demo</h3>
+                    <p>Create and remove elements dynamically:</p>
+                    <div class="dom-demo">
+                        <div id="elementContainer" class="border p-3 mb-3">
+                            <p>Initial content</p>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" id="newElementText" class="form-control d-inline-block w-auto me-2" placeholder="Element text">
+                            <button onclick="createNewElement()" class="btn btn-success btn-sm">Create Element</button>
+                            <button onclick="removeLastElement()" class="btn btn-danger btn-sm">Remove Last</button>
+                        </div>
+                        <div id="elementCount" class="text-muted">Elements: 1</div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>JavaScript Code:</h4>
+                    <pre><code>function createNewElement() {
+    const container = document.getElementById('elementContainer');
+    const newElement = document.createElement('p');
+    newElement.textContent = 'New element created!';
+    container.appendChild(newElement);
+    updateElementCount();
+}
+
+function removeLastElement() {
+    const container = document.getElementById('elementContainer');
+    const elements = container.querySelectorAll('p');
+    if (elements.length > 1) {
+        container.removeChild(elements[elements.length - 1]);
+        updateElementCount();
+    }
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- Event Handling Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Event Handling Demo</h3>
+                    <p>Interactive event demonstrations:</p>
+                    <div class="event-demo">
+                        <div class="interactive-box" id="eventBox">
+                            <p>Hover, click, or double-click me!</p>
+                            <div class="event-log mt-2">
+                                <small>Event log will appear here...</small>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <button class="btn btn-outline-primary btn-sm" onclick="clearEventLog()">Clear Log</button>
+                            <button class="btn btn-outline-secondary btn-sm" onclick="addEventListeners()">Add Listeners</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>JavaScript Code:</h4>
+                    <pre><code>function addEventListeners() {
+    const box = document.getElementById('eventBox');
+    
+    box.addEventListener('click', (e) => {
+        logEvent('Click event triggered');
+    });
+    
+    box.addEventListener('mouseover', (e) => {
+        logEvent('Mouse over event');
+    });
+    
+    box.addEventListener('dblclick', (e) => {
+        logEvent('Double click event');
+    });
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- Local Storage Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Local Storage Demo</h3>
+                    <p>Store and retrieve data from browser storage:</p>
+                    <div class="storage-demo">
+                        <div class="mb-3">
+                            <input type="text" id="storageKey" class="form-control d-inline-block w-auto me-2" placeholder="Key" value="userPreference">
+                            <input type="text" id="storageValue" class="form-control d-inline-block w-auto me-2" placeholder="Value" value="dark theme">
+                            <button onclick="saveToStorage()" class="btn btn-primary btn-sm">Save</button>
+                        </div>
+                        <div class="mb-3">
+                            <button onclick="loadFromStorage()" class="btn btn-success btn-sm">Load</button>
+                            <button onclick="clearStorage()" class="btn btn-danger btn-sm">Clear</button>
+                        </div>
+                        <div id="storageResult" class="p-2 bg-light border rounded">
+                            <small>Storage result will appear here...</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>JavaScript Code:</h4>
+                    <pre><code>function saveToStorage() {
+    const key = document.getElementById('storageKey').value;
+    const value = document.getElementById('storageValue').value;
+    localStorage.setItem(key, value);
+    showStorageResult(`Saved: ${key} = ${value}`);
+}
+
+function loadFromStorage() {
+    const key = document.getElementById('storageKey').value;
+    const value = localStorage.getItem(key);
+    showStorageResult(`Loaded: ${key} = ${value}`);
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- Timer Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Timer & Counter Demo</h3>
+                    <p>JavaScript timing functions:</p>
+                    <div class="timer-demo">
+                        <div class="text-center mb-3">
+                            <h4 id="counterDisplay">0</h4>
+                            <div class="btn-group">
+                                <button onclick="startCounter()" class="btn btn-success btn-sm">Start</button>
+                                <button onclick="stopCounter()" class="btn btn-danger btn-sm">Stop</button>
+                                <button onclick="resetCounter()" class="btn btn-secondary btn-sm">Reset</button>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <div id="timerDisplay" class="h5">00:00</div>
+                            <button onclick="startTimer()" class="btn btn-outline-primary btn-sm">Start Timer</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>JavaScript Code:</h4>
+                    <pre><code>let counterInterval;
+let counter = 0;
+
+function startCounter() {
+    counterInterval = setInterval(() => {
+        counter++;
+        document.getElementById('counterDisplay').textContent = counter;
+    }, 1000);
+}
+
+function stopCounter() {
+    clearInterval(counterInterval);
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container text-center">
+            <h4 class="text-white mb-4">Khushi Gurung</h4>
+            <p class="text-light">BSc.IT Student | Full Stack Development Enthusiast</p>
+            <p class="text-light small">Created for CET138 – Full Stack Development Assignment 1</p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

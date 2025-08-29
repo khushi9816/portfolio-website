@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - Khushi Gurung Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/Favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/Favicon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../assets/images/logo.png" alt="Khushi Gurung Logo" class="navbar-logo me-2">
+                Khushi Gurung
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section html-hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold text-white mb-4">
+                        <i class="fab fa-html5 me-3"></i>HTML
+                    </h1>
+                    <h2 class="h3 text-light mb-4">HyperText Markup Language</h2>
+                    <p class="lead text-light mb-5">
+                        The foundation of every website. Learn how HTML creates the structure, 
+                        content, and meaning of web pages through semantic markup.
+                    </p>
+                    <a href="#content" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-down me-2"></i>Learn HTML
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="content" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="content-card">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fab fa-html5 me-3 text-danger"></i>
+                            What is HTML?
+                        </h2>
+                        
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-book text-primary me-2"></i>Definition & Purpose</h3>
+                            <p class="lead">
+                                <strong>HTML (HyperText Markup Language)</strong> is the standard markup language used to create web pages. 
+                                It's not a programming language, but rather a markup language that tells web browsers how to structure 
+                                and display content on the internet.
+                            </p>
+                            
+                            <div class="key-points">
+                                <h4>Key Characteristics:</h4>
+                                <ul>
+                                    <li><strong>Markup Language:</strong> Uses tags to define elements and their relationships</li>
+                                    <li><strong>Structure:</strong> Creates the skeleton and organization of web content</li>
+                                    <li><strong>Semantic:</strong> Provides meaning and context to content</li>
+                                    <li><strong>Universal:</strong> Works across all browsers and devices</li>
+                                    <li><strong>Accessible:</strong> Enables screen readers and assistive technologies</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-cogs text-success me-2"></i>How HTML Works</h3>
+                            <p>
+                                HTML works by using a system of <strong>tags</strong> (also called elements) that are enclosed in angle brackets. 
+                                These tags tell the browser what type of content each piece is and how it should be displayed.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Basic HTML Structure:</h4>
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;title&gt;Page Title&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Main Heading&lt;/h1&gt;
+        &lt;p&gt;This is a paragraph.&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>What Each Part Does:</h5>
+                                    <ul>
+                                        <li><strong>&lt;!DOCTYPE html&gt;</strong> - Declares this is an HTML5 document</li>
+                                        <li><strong>&lt;html&gt;</strong> - Root element containing the entire page</li>
+                                        <li><strong>&lt;head&gt;</strong> - Contains metadata, title, and links to external resources</li>
+                                        <li><strong>&lt;title&gt;</strong> - Sets the page title shown in browser tabs</li>
+                                        <li><strong>&lt;body&gt;</strong> - Contains all visible content on the page</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-tags text-warning me-2"></i>HTML Elements & Tags</h3>
+                            <p>
+                                HTML elements are the building blocks of web pages. Each element consists of an opening tag, 
+                                content, and a closing tag (except for self-closing elements).
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Common HTML Elements:</h4>
+                                
+                                <h5>Text Elements:</h5>
+                                <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;          &lt;!-- Largest heading --&gt;
+&lt;h2&gt;Sub Heading&lt;/h2&gt;        &lt;!-- Second level heading --&gt;
+&lt;p&gt;Paragraph text&lt;/p&gt;        &lt;!-- Paragraph of text --&gt;
+&lt;strong&gt;Bold text&lt;/strong&gt;    &lt;!-- Important/bold text --&gt;
+&lt;em&gt;Italic text&lt;/em&gt;         &lt;!-- Emphasized text --&gt;
+&lt;br&gt;                         &lt;!-- Line break (self-closing) --&gt;</code></pre>
+                                
+                                <h5>List Elements:</h5>
+                                <pre><code>&lt;ul&gt;                         &lt;!-- Unordered list --&gt;
+    &lt;li&gt;First item&lt;/li&gt;      &lt;!-- List item --&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;                         &lt;!-- Ordered list --&gt;
+    &lt;li&gt;Step 1&lt;/li&gt;
+    &lt;li&gt;Step 2&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+                                
+                                <h5>Link & Image Elements:</h5>
+                                <pre><code>&lt;a href="https://example.com"&gt;Link text&lt;/a&gt;  &lt;!-- Hyperlink --&gt;
+&lt;img src="image.jpg" alt="Description"&gt;        &lt;!-- Image (self-closing) --&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-brain text-info me-2"></i>Semantic HTML</h3>
+                            <p>
+                                <strong>Semantic HTML</strong> means using HTML elements that clearly describe their meaning and purpose. 
+                                This makes websites more accessible, SEO-friendly, and easier to maintain.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Semantic vs Non-Semantic:</h4>
+                                
+                                <h5>❌ Non-Semantic (Old Way):</h5>
+                                <pre><code>&lt;div class="header"&gt;Website Title&lt;/div&gt;
+&lt;div class="nav"&gt;Navigation Menu&lt;/div&gt;
+&lt;div class="main"&gt;Main Content&lt;/div&gt;
+&lt;div class="footer"&gt;Copyright Info&lt;/div&gt;</code></pre>
+                                
+                                <h5>✅ Semantic (Modern Way):</h5>
+                                <pre><code>&lt;header&gt;Website Title&lt;/header&gt;
+&lt;nav&gt;Navigation Menu&lt;/nav&gt;
+&lt;main&gt;Main Content&lt;/main&gt;
+&lt;footer&gt;Copyright Info&lt;/footer&gt;</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Why Semantic HTML Matters:</h5>
+                                    <ul>
+                                        <li><strong>Accessibility:</strong> Screen readers understand the page structure</li>
+                                        <li><strong>SEO:</strong> Search engines better understand your content</li>
+                                        <li><strong>Maintenance:</strong> Easier for developers to understand code</li>
+                                        <li><strong>Future-proof:</strong> Works better with new technologies</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-table text-success me-2"></i>HTML Tables & Forms</h3>
+                            <p>
+                                Tables organize data in rows and columns, while forms collect user input. Both are essential 
+                                for creating interactive and data-rich websites.
+                            </p>
+                            
+                            <div class="theory-section mb-4">
+                                <h4><i class="fas fa-info-circle text-info me-2"></i>Advanced HTML Concepts</h4>
+                                <p>
+                                    Modern HTML5 introduces several powerful features that go beyond basic markup:
+                                </p>
+                                
+                                <div class="key-points">
+                                    <h5>HTML5 Semantic Elements:</h5>
+                                    <ul>
+                                        <li><strong>&lt;article&gt;</strong> - Self-contained content that could be distributed independently</li>
+                                        <li><strong>&lt;section&gt;</strong> - Thematic grouping of content</li>
+                                        <li><strong>&lt;aside&gt;</strong> - Content that's tangentially related to the main content</li>
+                                        <li><strong>&lt;nav&gt;</strong> - Navigation links</li>
+                                        <li><strong>&lt;figure&gt;</strong> - Self-contained content like images, diagrams, etc.</li>
+                                        <li><strong>&lt;figcaption&gt;</strong> - Caption for a figure element</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="key-points">
+                                    <h5>HTML5 Form Features:</h5>
+                                    <ul>
+                                        <li><strong>Input Types:</strong> email, url, tel, date, time, color, range, file</li>
+                                        <li><strong>Form Validation:</strong> required, pattern, min, max attributes</li>
+                                        <li><strong>Data Attributes:</strong> Custom data-* attributes for JavaScript</li>
+                                        <li><strong>Microdata:</strong> Structured data for search engines</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="example-box">
+                                <h4>HTML Table Structure:</h4>
+                                <pre><code>&lt;table border="1"&gt;
+    &lt;thead&gt;                    &lt;!-- Table header --&gt;
+        &lt;tr&gt;                   &lt;!-- Table row --&gt;
+            &lt;th&gt;Name&lt;/th&gt;      &lt;!-- Table header cell --&gt;
+            &lt;th&gt;Age&lt;/th&gt;
+            &lt;th&gt;City&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;                    &lt;!-- Table body --&gt;
+        &lt;tr&gt;
+            &lt;td&gt;John&lt;/td&gt;     &lt;!-- Table data cell --&gt;
+            &lt;td&gt;25&lt;/td&gt;
+            &lt;td&gt;London&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                                
+                                <h4>HTML Form Elements:</h4>
+                                <pre><code>&lt;form action="/submit" method="POST"&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" required&gt;
+    
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+    
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message"&gt;&lt;/textarea&gt;
+    
+    &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-universal-access text-warning me-2"></i>HTML Accessibility</h3>
+                            <p>
+                                <strong>Accessibility</strong> ensures that websites can be used by people with disabilities. 
+                                HTML provides many built-in features to make content accessible to everyone.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Accessibility Best Practices:</h4>
+                                
+                                <h5>Alt Text for Images:</h5>
+                                <pre><code>&lt;!-- Good: Descriptive alt text --&gt;
+&lt;img src="cat.jpg" alt="A fluffy orange cat sleeping on a windowsill"&gt;
+
+&lt;!-- Bad: Generic alt text --&gt;
+&lt;img src="cat.jpg" alt="cat"&gt;
+
+&lt;!-- Decorative images --&gt;
+&lt;img src="decoration.jpg" alt=""&gt;</code></pre>
+                                
+                                <h5>Form Labels & ARIA:</h5>
+                                <pre><code>&lt;!-- Proper label association --&gt;
+&lt;label for="username"&gt;Username:&lt;/label&gt;
+&lt;input type="text" id="username" name="username"&gt;
+
+&lt;!-- ARIA labels for complex elements --&gt;
+&lt;button aria-label="Close dialog"&gt;×&lt;/button&gt;
+&lt;div role="alert" aria-live="polite"&gt;Form submitted successfully!&lt;/div&gt;</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Accessibility Benefits:</h5>
+                                    <ul>
+                                        <li><strong>Screen Readers:</strong> Can properly interpret your content</li>
+                                        <li><strong>Keyboard Navigation:</strong> Users can navigate without a mouse</li>
+                                        <li><strong>Legal Compliance:</strong> Meets accessibility standards and laws</li>
+                                        <li><strong>Better UX:</strong> Improves experience for all users</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-mobile-alt text-primary me-2"></i>HTML5 Features</h3>
+                            <p>
+                                HTML5 introduced many new elements and features that make web development easier and more powerful. 
+                                These modern features help create better user experiences and more semantic markup.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>New HTML5 Elements:</h4>
+                                <pre><code>&lt;!-- Semantic elements --&gt;
+&lt;article&gt;Independent content piece&lt;/article&gt;
+&lt;section&gt;Thematic grouping&lt;/section&gt;
+&lt;aside&gt;Related content&lt;/aside&gt;
+&lt;figure&gt;Self-contained content&lt;/figure&gt;
+&lt;figcaption&gt;Figure caption&lt;/figcaption&gt;
+
+&lt;!-- Media elements --&gt;
+&lt;video controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    Your browser doesn't support video.
+&lt;/video&gt;
+
+&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    Your browser doesn't support audio.
+&lt;/audio&gt;</code></pre>
+                                
+                                <h4>HTML5 Input Types:</h4>
+                                <pre><code>&lt;!-- Modern input types --&gt;
+&lt;input type="email" placeholder="Enter email"&gt;
+&lt;input type="tel" placeholder="Phone number"&gt;
+&lt;input type="date"&gt;
+&lt;input type="color"&gt;
+&lt;input type="range" min="0" max="100"&gt;
+&lt;input type="search" placeholder="Search..."&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-lightbulb text-warning me-2"></i>Why HTML is Important</h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-globe text-primary me-2"></i>Web Foundation</h4>
+                                        <p>HTML is the backbone of every website. Without it, there would be no structure, 
+                                        no content, and no way to display information on the internet.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-users text-success me-2"></i>Universal Language</h4>
+                                        <p>HTML works on every device, browser, and platform. It's the common language 
+                                        that makes the web accessible to everyone, everywhere.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-code text-info me-2"></i>Developer Essential</h4>
+                                        <p>Every web developer must know HTML. It's the first step in web development 
+                                        and the foundation for learning CSS and JavaScript.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-rocket text-warning me-2"></i>Career Growth</h4>
+                                        <p>HTML skills are in high demand. Understanding HTML opens doors to front-end 
+                                        development, UX design, and many other tech careers.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Examples Section -->
+    <section class="examples-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Working Examples</h2>
+            
+            <!-- Form Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Interactive Form Demo</h3>
+                    <p>This form demonstrates HTML form elements, validation, and semantic structure:</p>
+                    <form id="demoForm" class="demo-form">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit Form</button>
+                    </form>
+                    <div id="formResult" class="mt-3"></div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>HTML Code:</h4>
+                    <pre><code>&lt;form id="demoForm"&gt;
+    &lt;div class="mb-3"&gt;
+        &lt;label for="name"&gt;Full Name *&lt;/label&gt;
+        &lt;input type="text" id="name" required&gt;
+    &lt;/div&gt;
+    &lt;div class="mb-3"&gt;
+        &lt;label for="email"&gt;Email Address *&lt;/label&gt;
+        &lt;input type="email" id="email" required&gt;
+    &lt;/div&gt;
+    &lt;button type="submit"&gt;Submit Form&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- Table Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Data Table Demo</h3>
+                    <p>This table demonstrates semantic HTML table structure:</p>
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Technology</th>
+                                <th>Purpose</th>
+                                <th>Difficulty</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>HTML</td>
+                                <td>Structure</td>
+                                <td>Beginner</td>
+                            </tr>
+                            <tr>
+                                <td>CSS</td>
+                                <td>Styling</td>
+                                <td>Beginner</td>
+                            </tr>
+                            <tr>
+                                <td>JavaScript</td>
+                                <td>Interactivity</td>
+                                <td>Intermediate</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="col-lg-6">
+                    <h4>HTML Code:</h4>
+                    <pre><code>&lt;table class="table"&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Technology&lt;/th&gt;
+            &lt;th&gt;Purpose&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;HTML&lt;/td&gt;
+            &lt;td&gt;Structure&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- List Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Interactive List Demo</h3>
+                    <p>Add and remove items from this list:</p>
+                    <div class="list-demo">
+                        <ul id="demoList" class="list-group">
+                            <li class="list-group-item">HTML Basics</li>
+                            <li class="list-group-item">CSS Styling</li>
+                            <li class="list-group-item">JavaScript Functions</li>
+                        </ul>
+                        <div class="mt-3">
+                            <input type="text" id="newItem" class="form-control d-inline-block w-auto me-2" placeholder="New item">
+                            <button onclick="addListItem()" class="btn btn-success btn-sm">Add</button>
+                            <button onclick="removeListItem()" class="btn btn-danger btn-sm">Remove Last</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>HTML Code:</h4>
+                    <pre><code>&lt;ul id="demoList"&gt;
+    &lt;li&gt;HTML Basics&lt;/li&gt;
+    &lt;li&gt;CSS Styling&lt;/li&gt;
+    &lt;li&gt;JavaScript Functions&lt;/li&gt;
+&lt;/ul&gt;
+&lt;input type="text" id="newItem"&gt;
+&lt;button onclick="addListItem()"&gt;Add&lt;/button&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container text-center">
+            <h4 class="text-white mb-4">Khushi Gurung</h4>
+            <p class="text-light">BSc.IT Student | Full Stack Development Enthusiast</p>
+            <p class="text-light small">Created for CET138 – Full Stack Development Assignment 1</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

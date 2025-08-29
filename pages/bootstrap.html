@@ -1,0 +1,546 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Framework - Khushi Gurung Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/Favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/Favicon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../assets/images/logo.png" alt="Khushi Gurung Logo" class="navbar-logo me-2">
+                Khushi Gurung
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section bootstrap-hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold text-white mb-4">
+                        <i class="fab fa-bootstrap me-3"></i>Bootstrap
+                    </h1>
+                    <h2 class="h3 text-light mb-4">Front-End Framework</h2>
+                    <p class="lead text-light mb-5">
+                        The world's most popular CSS framework. Learn how Bootstrap provides pre-built components, 
+                        responsive grid systems, and utility classes for rapid web development.
+                    </p>
+                    <a href="#content" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-down me-2"></i>Learn Bootstrap
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="content" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="content-card">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fab fa-bootstrap me-3 text-purple"></i>
+                            What is Bootstrap?
+                        </h2>
+                        
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-book text-primary me-2"></i>Definition & Purpose</h3>
+                            <p class="lead">
+                                <strong>Bootstrap</strong> is a free, open-source CSS framework developed by Twitter that provides 
+                                pre-designed components, responsive grid systems, and utility classes to help developers create 
+                                modern, mobile-first websites quickly and efficiently.
+                            </p>
+                            
+                            <div class="key-points">
+                                <h4>Key Characteristics:</h4>
+                                <ul>
+                                    <li><strong>Mobile-First:</strong> Designed for mobile devices first, then scaled up</li>
+                                    <li><strong>Component Library:</strong> Pre-built UI components like buttons, cards, and forms</li>
+                                    <li><strong>Responsive Grid:</strong> 12-column grid system that adapts to all screen sizes</li>
+                                    <li><strong>Utility Classes:</strong> Helper classes for spacing, colors, and typography</li>
+                                    <li><strong>Cross-Browser:</strong> Works consistently across all modern browsers</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-cogs text-success me-2"></i>How Bootstrap Works</h3>
+                            <p>
+                                Bootstrap works by providing a comprehensive set of CSS classes and JavaScript components that 
+                                you can apply directly to HTML elements. It uses CSS Grid and Flexbox under the hood to create 
+                                responsive layouts and provides consistent styling across different browsers.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Basic Bootstrap Implementation:</h4>
+                                <pre><code>&lt;!-- Include Bootstrap CSS --&gt;
+&lt;link href="bootstrap.min.css" rel="stylesheet"&gt;
+
+&lt;!-- Use Bootstrap classes --&gt;
+&lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-md-6"&gt;
+            &lt;div class="card"&gt;
+                &lt;div class="card-body"&gt;
+                    &lt;h5 class="card-title"&gt;Card Title&lt;/h5&gt;
+                    &lt;p class="card-text"&gt;Card content here&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>What This Does:</h5>
+                                    <ul>
+                                        <li><strong>container:</strong> Creates a responsive container with max-width</li>
+                                        <li><strong>row:</strong> Creates a flexbox row for the grid system</li>
+                                        <li><strong>col-md-6:</strong> Creates a column that's 6/12 wide on medium+ screens</li>
+                                        <li><strong>card:</strong> Applies Bootstrap's card component styling</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-th text-warning me-2"></i>Bootstrap Grid System & Layout Principles</h3>
+                            <p>
+                                The Bootstrap grid system is a powerful 12-column layout system that automatically adapts 
+                                to different screen sizes. It uses CSS Flexbox and provides responsive breakpoints for 
+                                mobile, tablet, and desktop layouts.
+                            </p>
+                            
+                            <div class="theory-section mb-4">
+                                <h4><i class="fas fa-info-circle text-info me-2"></i>Grid System Fundamentals</h4>
+                                <p>
+                                    Understanding the Bootstrap grid system requires knowledge of these core concepts:
+                                </p>
+                                
+                                <div class="key-points">
+                                    <h5>Grid System Components:</h5>
+                                    <ul>
+                                        <li><strong>Container:</strong> Wraps the grid and provides max-width constraints</li>
+                                        <li><strong>Row:</strong> Horizontal group of columns with negative margins</li>
+                                        <li><strong>Column:</strong> Content containers that span a specific number of grid columns</li>
+                                        <li><strong>Gutters:</strong> Spacing between columns (controlled by padding)</li>
+                                        <li><strong>Breakpoints:</strong> CSS media query points where layouts change</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="key-points">
+                                    <h5>Responsive Breakpoint Philosophy:</h5>
+                                    <ul>
+                                        <li><strong>Mobile-First:</strong> Design for mobile first, then enhance for larger screens</li>
+                                        <li><strong>Progressive Enhancement:</strong> Start with basic layout, add complexity for larger screens</li>
+                                        <li><strong>Fluid Scaling:</strong> Layouts scale smoothly between breakpoints</li>
+                                        <li><strong>Consistent Spacing:</strong> Maintains visual rhythm across all screen sizes</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="example-box">
+                                <h4>Grid System Breakpoints:</h4>
+                                <pre><code>&lt;!-- Extra small devices (phones, 576px and down) --&gt;
+&lt;div class="col-12"&gt;Full width on mobile&lt;/div&gt;
+
+&lt;!-- Small devices (landscape phones, 576px and up) --&gt;
+&lt;div class="col-sm-6"&gt;Half width on small+&lt;/div&gt;
+
+&lt;!-- Medium devices (tablets, 768px and up) --&gt;
+&lt;div class="col-md-4"&gt;One-third width on medium+&lt;/div&gt;
+
+&lt;!-- Large devices (desktops, 992px and up) --&gt;
+&lt;div class="col-lg-3"&gt;Quarter width on large+&lt;/div&gt;
+
+&lt;!-- Extra large devices (large desktops, 1200px and up) --&gt;
+&lt;div class="col-xl-2"&gt;One-sixth width on xl+&lt;/div&gt;</code></pre>
+                                
+                                <h4>Responsive Grid Example:</h4>
+                                <pre><code>&lt;div class="row"&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+        &lt;!-- This element will be: --&gt;
+        &lt;!-- Mobile: 100% width (col-12) --&gt;
+        &lt;!-- Small+: 50% width (col-sm-6) --&gt;
+        &lt;!-- Medium+: 33.33% width (col-md-4) --&gt;
+        &lt;!-- Large+: 25% width (col-lg-3) --&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Grid System Benefits:</h5>
+                                    <ul>
+                                        <li><strong>Responsive:</strong> Automatically adapts to screen size</li>
+                                        <li><strong>Flexible:</strong> Easy to create complex layouts</li>
+                                        <li><strong>Consistent:</strong> Standardized spacing and alignment</li>
+                                        <li><strong>Mobile-First:</strong> Optimized for mobile devices</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-cube text-info me-2"></i>Bootstrap Components</h3>
+                            <p>
+                                Bootstrap provides a comprehensive library of pre-built UI components that you can use 
+                                immediately. These components are designed to be accessible, responsive, and customizable.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Common Bootstrap Components:</h4>
+                                
+                                <h5>Alerts:</h5>
+                                <pre><code>&lt;div class="alert alert-primary" role="alert"&gt;
+    This is a primary alert—check it out!
+&lt;/div&gt;
+
+&lt;div class="alert alert-success" role="alert"&gt;
+    &lt;h4 class="alert-heading"&gt;Well done!&lt;/h4&gt;
+    &lt;p&gt;You successfully read this important alert message.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="alert alert-warning alert-dismissible fade show" role="alert"&gt;
+    &lt;strong&gt;Holy guacamole!&lt;/strong&gt; You should check in on some of those fields below.
+    &lt;button type="button" class="btn-close" data-bs-dismiss="alert"&gt;&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+                                
+                                <h5>Cards:</h5>
+                                <pre><code>&lt;div class="card" style="width: 18rem;"&gt;
+    &lt;img src="..." class="card-img-top" alt="..."&gt;
+    &lt;div class="card-body"&gt;
+        &lt;h5 class="card-title"&gt;Card title&lt;/h5&gt;
+        &lt;p class="card-text"&gt;Some quick example text to build on the card title.&lt;/p&gt;
+        &lt;a href="#" class="btn btn-primary"&gt;Go somewhere&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                                
+                                <h5>Navigation:</h5>
+                                <pre><code>&lt;nav class="navbar navbar-expand-lg navbar-light bg-light"&gt;
+    &lt;div class="container-fluid"&gt;
+        &lt;a class="navbar-brand" href="#"&gt;Navbar&lt;/a&gt;
+        &lt;button class="navbar-toggler" type="button" data-bs-toggle="collapse"&gt;
+            &lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;div class="collapse navbar-collapse"&gt;
+            &lt;ul class="navbar-nav"&gt;
+                &lt;li class="nav-item"&gt;
+                    &lt;a class="nav-link active" href="#"&gt;Home&lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-tools text-success me-2"></i>Bootstrap Utility Classes</h3>
+                            <p>
+                                Bootstrap utility classes are single-purpose classes that help you quickly style elements 
+                                without writing custom CSS. They cover spacing, colors, typography, borders, and more.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Spacing Utilities:</h4>
+                                <pre><code>&lt;!-- Margin utilities --&gt;
+&lt;div class="m-0"&gt;No margin&lt;/div&gt;
+&lt;div class="mt-3"&gt;Top margin&lt;/div&gt;
+&lt;div class="mb-4"&gt;Bottom margin&lt;/div&gt;
+&lt;div class="mx-auto"&gt;Horizontal auto margin (center)&lt;/div&gt;
+
+&lt;!-- Padding utilities --&gt;
+&lt;div class="p-0"&gt;No padding&lt;/div&gt;
+&lt;div class="pt-2"&gt;Top padding&lt;/div&gt;
+&lt;div class="pb-3"&gt;Bottom padding&lt;/div&gt;
+&lt;div class="px-4"&gt;Horizontal padding&lt;/div&gt;</code></pre>
+                                
+                                <h4>Color & Background Utilities:</h4>
+                                <pre><code>&lt;!-- Text colors --&gt;
+&lt;p class="text-primary"&gt;Primary text&lt;/p&gt;
+&lt;p class="text-success"&gt;Success text&lt;/p&gt;
+&lt;p class="text-danger"&gt;Danger text&lt;/p&gt;
+&lt;p class="text-muted"&gt;Muted text&lt;/p&gt;
+
+&lt;!-- Background colors --&gt;
+&lt;div class="bg-primary text-white"&gt;Primary background&lt;/div&gt;
+&lt;div class="bg-success text-white"&gt;Success background&lt;/div&gt;
+&lt;div class="bg-warning"&gt;Warning background&lt;/div&gt;
+&lt;div class="bg-info text-white"&gt;Info background&lt;/div&gt;</code></pre>
+                                
+                                <h4>Display & Flexbox Utilities:</h4>
+                                <pre><code>&lt;!-- Display utilities --&gt;
+&lt;div class="d-none"&gt;Hidden element&lt;/div&gt;
+&lt;div class="d-block"&gt;Block element&lt;/div&gt;
+&lt;div class="d-flex"&gt;Flexbox container&lt;/div&gt;
+&lt;div class="d-grid"&gt;Grid container&lt;/div&gt;
+
+&lt;!-- Flexbox utilities --&gt;
+&lt;div class="d-flex justify-content-center"&gt;Centered content&lt;/div&gt;
+&lt;div class="d-flex align-items-center"&gt;Vertically centered&lt;/div&gt;
+&lt;div class="d-flex flex-column"&gt;Vertical flexbox&lt;/div&gt;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-mobile-alt text-warning me-2"></i>Responsive Breakpoints</h3>
+                            <p>
+                                Bootstrap uses specific breakpoints to determine when to apply different styles. These 
+                                breakpoints are based on common device sizes and help create truly responsive designs.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Bootstrap Breakpoints:</h4>
+                                <pre><code>/* Extra small devices (portrait phones, less than 576px) */
+/* No media query for xs since this is the default */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { ... }
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { ... }
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { ... }
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { ... }
+
+/* Extra extra large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { ... }</code></pre>
+                                
+                                <h4>Responsive Column Classes:</h4>
+                                <pre><code>&lt;div class="row"&gt;
+    &lt;!-- Mobile: 1 column (12/12) --&gt;
+    &lt;!-- Tablet: 2 columns (6/12 each) --&gt;
+    &lt;!-- Desktop: 3 columns (4/12 each) --&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4"&gt;Column 1&lt;/div&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4"&gt;Column 2&lt;/div&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4"&gt;Column 3&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Breakpoint Strategy:</h5>
+                                    <ul>
+                                        <li><strong>Mobile-First:</strong> Design for mobile, then enhance for larger screens</li>
+                                        <li><strong>Progressive Enhancement:</strong> Add features as screen size increases</li>
+                                        <li><strong>Consistent Experience:</strong> Maintain usability across all devices</li>
+                                        <li><strong>Performance:</strong> Optimize for mobile performance</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-lightbulb text-warning me-2"></i>Why Bootstrap is Important</h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-rocket text-primary me-2"></i>Rapid Development</h4>
+                                        <p>Bootstrap allows developers to create professional websites quickly using 
+                                        pre-built components and utilities, saving hours of custom CSS development.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-mobile-alt text-success me-2"></i>Mobile-First Design</h4>
+                                        <p>Built with mobile devices in mind, Bootstrap ensures websites work perfectly 
+                                        on all screen sizes and devices from the start.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-users text-info me-2"></i>Industry Standard</h4>
+                                        <p>Bootstrap is used by millions of websites and is an industry standard that 
+                                        employers expect developers to know and use effectively.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-code text-warning me-2"></i>Learning Foundation</h4>
+                                        <p>Understanding Bootstrap teaches important concepts like responsive design, 
+                                        CSS frameworks, and component-based development.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Examples Section -->
+    <section class="examples-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Working Examples</h2>
+            
+            <!-- Grid System Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Responsive Grid Demo</h3>
+                    <p>Resize your browser to see the responsive grid in action:</p>
+                    <div class="responsive-grid">
+                        <div class="row">
+                            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-2">
+                                <div class="breakpoint-item bg-primary text-white p-2 text-center">XS: 12</div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-2">
+                                <div class="breakpoint-item bg-success text-white p-2 text-center">SM: 6</div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-2">
+                                <div class="breakpoint-item bg-info text-white p-2 text-center">MD: 4</div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-2">
+                                <div class="breakpoint-item bg-warning text-white p-2 text-center">LG: 3</div>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <small class="text-muted">Current breakpoint: <span id="currentBreakpoint">Unknown</span></small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>Bootstrap Code:</h4>
+                    <pre><code>&lt;div class="row"&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+        Content
+    &lt;/div&gt;
+    &lt;div class="col-12 col-sm-6 col-md-4 col-lg-3"&gt;
+        Content
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- Components Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Bootstrap Components Demo</h3>
+                    <p>Interactive Bootstrap components:</p>
+                    <div class="components-demo">
+                        <div class="alert alert-info alert-dismissible fade show" role="alert">
+                            <strong>Info!</strong> This alert can be dismissed.
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                        
+                        <div class="card mb-3">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">Interactive Card</h5>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">This card demonstrates Bootstrap's card component.</p>
+                                <button class="btn btn-primary btn-sm" onclick="toggleCardContent()">Toggle Content</button>
+                            </div>
+                        </div>
+                        
+                        <div class="progress mb-3">
+                            <div class="progress-bar" role="progressbar" style="width: 75%" id="demoProgress">75%</div>
+                        </div>
+                        <button class="btn btn-outline-primary btn-sm" onclick="updateProgress()">Update Progress</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>Bootstrap Code:</h4>
+                    <pre><code>&lt;div class="alert alert-info"&gt;
+    &lt;strong&gt;Info!&lt;/strong&gt; Alert message
+&lt;/div&gt;
+
+&lt;div class="card"&gt;
+    &lt;div class="card-header"&gt;Header&lt;/div&gt;
+    &lt;div class="card-body"&gt;Content&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="progress"&gt;
+    &lt;div class="progress-bar" style="width: 75%"&gt;75%&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+
+            <!-- Utility Classes Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Utility Classes Demo</h3>
+                    <p>Bootstrap utility classes for spacing and display:</p>
+                    <div class="utility-demo">
+                        <div class="d-flex justify-content-between align-items-center mb-3 p-3 bg-light">
+                            <span>Flexbox utilities</span>
+                            <button class="btn btn-sm btn-outline-secondary" onclick="toggleUtilityDemo()">Toggle</button>
+                        </div>
+                        
+                        <div class="text-center p-3 mb-3 bg-warning bg-opacity-25">
+                            <span class="text-dark">Centered text with background opacity</span>
+                        </div>
+                        
+                        <div class="d-none d-md-block p-2 bg-success text-white text-center">
+                            This is visible on medium screens and up
+                        </div>
+                        
+                        <div class="d-md-none p-2 bg-danger text-white text-center">
+                            This is visible on small screens only
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>Bootstrap Code:</h4>
+                    <pre><code>&lt;div class="d-flex justify-content-between"&gt;
+    Flexbox utilities
+&lt;/div&gt;
+
+&lt;div class="text-center bg-warning bg-opacity-25"&gt;
+    Centered with opacity
+&lt;/div&gt;
+
+&lt;div class="d-none d-md-block"&gt;
+    Hidden on small screens
+&lt;/div&gt;</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container text-center">
+            <h4 class="text-white mb-4">Khushi Gurung</h4>
+            <p class="text-light">BSc.IT Student | Full Stack Development Enthusiast</p>
+            <p class="text-light small">Created for CET138 – Full Stack Development Assignment 1</p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

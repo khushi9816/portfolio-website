@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Khushi Gurung Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/Favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/Favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/Favicon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../assets/images/logo.png" alt="Khushi Gurung Logo" class="navbar-logo me-2">
+                Khushi Gurung
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section css-hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold text-white mb-4">
+                        <i class="fab fa-css3-alt me-3"></i>CSS
+                    </h1>
+                    <h2 class="h3 text-light mb-4">Cascading Style Sheets</h2>
+                    <p class="lead text-light mb-5">
+                        Transform plain HTML into beautiful, responsive designs. Learn how CSS controls 
+                        layout, colors, typography, and creates stunning visual experiences.
+                    </p>
+                    <a href="#content" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-down me-2"></i>Learn CSS
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="content" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="content-card">
+                        <h2 class="section-title text-center mb-5">
+                            <i class="fab fa-css3-alt me-3 text-primary"></i>
+                            What is CSS?
+                        </h2>
+                        
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-book text-primary me-2"></i>Definition & Purpose</h3>
+                            <p class="lead">
+                                <strong>CSS (Cascading Style Sheets)</strong> is a style sheet language used to describe the presentation 
+                                of a document written in HTML. While HTML provides the structure and content, CSS controls how that 
+                                content looks and is laid out on the page.
+                            </p>
+                            
+                            <div class="key-points">
+                                <h4>Key Characteristics:</h4>
+                                <ul>
+                                    <li><strong>Separation of Concerns:</strong> Keeps styling separate from HTML structure</li>
+                                    <li><strong>Cascading:</strong> Multiple CSS rules can apply to the same element</li>
+                                    <li><strong>Inheritance:</strong> Child elements inherit styles from parent elements</li>
+                                    <li><strong>Specificity:</strong> More specific selectors override general ones</li>
+                                    <li><strong>Responsive:</strong> Adapts layouts to different screen sizes</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-cogs text-success me-2"></i>How CSS Works</h3>
+                            <p>
+                                CSS works through a system of <strong>selectors</strong> and <strong>declarations</strong>. 
+                                Selectors target HTML elements, and declarations specify what styles to apply to those elements.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>CSS Rule Structure:</h4>
+                                <pre><code>selector {
+    property: value;
+    another-property: value;
+}</code></pre>
+                                
+                                <h4>Real Example:</h4>
+                                <pre><code>h1 {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>CSS Rule Components:</h5>
+                                    <ul>
+                                        <li><strong>Selector:</strong> `h1` - targets all h1 elements</li>
+                                        <li><strong>Declaration Block:</strong> Everything between `{ }`</li>
+                                        <li><strong>Property:</strong> `color`, `font-size`, etc.</li>
+                                        <li><strong>Value:</strong> `blue`, `24px`, etc.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-palette text-warning me-2"></i>CSS Selectors & Specificity</h3>
+                            <p>
+                                CSS selectors are patterns used to select and style HTML elements. Understanding selectors is crucial 
+                                for targeting the right elements and applying styles effectively.
+                            </p>
+                            
+                            <div class="theory-section mb-4">
+                                <h4><i class="fas fa-info-circle text-info me-2"></i>CSS Specificity Hierarchy</h4>
+                                <p>
+                                    CSS specificity determines which rules take precedence when multiple rules target the same element:
+                                </p>
+                                
+                                <div class="key-points">
+                                    <h5>Specificity Order (Highest to Lowest):</h5>
+                                    <ul>
+                                        <li><strong>!important</strong> - Overrides all other rules (use sparingly)</li>
+                                        <li><strong>Inline styles</strong> - Styles applied directly to HTML elements</li>
+                                        <li><strong>ID selectors</strong> - #id (specificity: 100)</li>
+                                        <li><strong>Class selectors</strong> - .class, [attribute], :pseudo-class (specificity: 10)</li>
+                                        <li><strong>Element selectors</strong> - h1, p, div (specificity: 1)</li>
+                                        <li><strong>Universal selector</strong> - * (specificity: 0)</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="example-box">
+                                    <h5>Specificity Examples:</h5>
+                                    <pre><code>/* Specificity: 1 */
+p { color: blue; }
+
+/* Specificity: 10 */
+.highlight { color: yellow; }
+
+/* Specificity: 11 */
+p.highlight { color: orange; }
+
+/* Specificity: 100 */
+#main-title { color: red; }
+
+/* Specificity: 111 - This wins! */
+p.highlight#main-title { color: green; }</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="example-box">
+                                <h4>Types of CSS Selectors:</h4>
+                                
+                                <h5>Element Selectors:</h5>
+                                <pre><code>h1 { color: red; }           /* All h1 elements */
+p { font-size: 16px; }        /* All p elements */
+div { background: yellow; }    /* All div elements */</code></pre>
+                                
+                                <h5>Class Selectors:</h5>
+                                <pre><code>.highlight { background: yellow; }     /* Elements with class="highlight" */
+.button { padding: 10px; }              /* Elements with class="button" */
+.error { color: red; }                   /* Elements with class="error" */</code></pre>
+                                
+                                <h5>ID Selectors:</h5>
+                                <pre><code>#header { height: 80px; }           /* Element with id="header" */
+#main-content { width: 100%; }         /* Element with id="main-content" */
+#footer { background: #333; }          /* Element with id="footer" */</code></pre>
+                                
+                                <h5>Descendant Selectors:</h5>
+                                <pre><code>nav a { color: blue; }              /* All a elements inside nav */
+.container p { margin: 10px; }         /* All p elements inside .container */
+header h1 { font-size: 32px; }         /* All h1 elements inside header */</code></pre>
+                                
+                                <h5>Pseudo-classes:</h5>
+                                <pre><code>a:hover { color: red; }            /* Links when hovered */
+button:active { transform: scale(0.95); }  /* Buttons when clicked */
+input:focus { border-color: blue; }    /* Inputs when focused */</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-paint-brush text-info me-2"></i>CSS Properties & Values</h3>
+                            <p>
+                                CSS properties control specific aspects of an element's appearance, such as color, size, position, 
+                                and behavior. Each property accepts specific types of values.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Common CSS Properties:</h4>
+                                
+                                <h5>Text & Typography:</h5>
+                                <pre><code>h1 {
+    color: #333333;              /* Text color */
+    font-family: Arial, sans-serif;  /* Font family */
+    font-size: 24px;            /* Font size */
+    font-weight: bold;          /* Font weight */
+    text-align: center;         /* Text alignment */
+    line-height: 1.5;           /* Line spacing */
+    text-decoration: underline; /* Text decoration */
+}</code></pre>
+                                
+                                <h5>Box Model Properties:</h5>
+                                <pre><code>.box {
+    width: 200px;               /* Element width */
+    height: 150px;              /* Element height */
+    padding: 20px;              /* Internal spacing */
+    margin: 15px;               /* External spacing */
+    border: 2px solid black;    /* Border */
+    border-radius: 10px;        /* Rounded corners */
+}</code></pre>
+                                
+                                <h5>Background & Colors:</h5>
+                                <pre><code>.card {
+    background-color: white;    /* Background color */
+    background-image: url('bg.jpg');  /* Background image */
+    background-size: cover;     /* Image sizing */
+    background-position: center; /* Image position */
+    background-repeat: no-repeat; /* Image repetition */
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-magic text-success me-2"></i>CSS Transitions & Animations</h3>
+                            <p>
+                                CSS transitions and animations allow elements to change smoothly over time, creating engaging 
+                                user experiences and interactive interfaces.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>CSS Transitions:</h4>
+                                <pre><code>.button {
+    background: blue;
+    transition: all 0.3s ease;  /* Smooth transition for all properties */
+}
+
+.button:hover {
+    background: darkblue;       /* Color changes smoothly on hover */
+    transform: scale(1.1);      /* Size increases smoothly */
+}</code></pre>
+                                
+                                <h4>CSS Animations:</h4>
+                                <pre><code>@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.slide-element {
+    animation: slideIn 1s ease-out;
+}</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Animation Properties:</h5>
+                                    <ul>
+                                        <li><strong>transition:</strong> Smooth property changes</li>
+                                        <li><strong>@keyframes:</strong> Define animation sequences</li>
+                                        <li><strong>animation:</strong> Apply keyframe animations</li>
+                                        <li><strong>transform:</strong> Move, rotate, scale elements</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-mobile-alt text-warning me-2"></i>Responsive Design with CSS</h3>
+                            <p>
+                                <strong>Responsive design</strong> ensures websites work well on all devices and screen sizes. 
+                                CSS provides powerful tools like media queries, Flexbox, and Grid to create flexible layouts.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Media Queries:</h4>
+                                <pre><code>/* Default styles for all devices */
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+/* Styles for tablets (768px and up) */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+        margin: 0 auto;
+    }
+}
+
+/* Styles for desktops (992px and up) */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}</code></pre>
+                                
+                                <h4>CSS Flexbox:</h4>
+                                <pre><code>.flex-container {
+    display: flex;              /* Enable flexbox */
+    justify-content: space-between;  /* Horizontal alignment */
+    align-items: center;        /* Vertical alignment */
+    flex-wrap: wrap;            /* Allow wrapping */
+}
+
+.flex-item {
+    flex: 1;                    /* Grow to fill space */
+    min-width: 200px;           /* Minimum width */
+}</code></pre>
+                                
+                                <h4>CSS Grid:</h4>
+                                <pre><code>.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  /* 3 equal columns */
+    grid-gap: 20px;             /* Space between items */
+    grid-template-rows: auto;   /* Auto-sized rows */
+}
+
+.grid-item {
+    grid-column: span 2;        /* Span 2 columns */
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-variables text-primary me-2"></i>CSS Variables (Custom Properties)</h3>
+                            <p>
+                                CSS variables (custom properties) allow you to store and reuse values throughout your stylesheet. 
+                                This makes it easier to maintain consistent designs and create theme systems.
+                            </p>
+                            
+                            <div class="example-box">
+                                <h4>Defining CSS Variables:</h4>
+                                <pre><code>:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --font-family: 'Arial', sans-serif;
+    --border-radius: 8px;
+    --box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}</code></pre>
+                                
+                                <h4>Using CSS Variables:</h4>
+                                <pre><code>.button {
+    background-color: var(--primary-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.card {
+    font-family: var(--font-family);
+    border: 1px solid var(--secondary-color);
+}</code></pre>
+                                
+                                <div class="explanation-box">
+                                    <h5>Benefits of CSS Variables:</h5>
+                                    <ul>
+                                        <li><strong>Consistency:</strong> Same values used everywhere</li>
+                                        <li><strong>Maintainability:</strong> Change once, updates everywhere</li>
+                                        <li><strong>Theming:</strong> Easy to create different color schemes</li>
+                                        <li><strong>Reusability:</strong> Define once, use many times</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="theory-section mb-5">
+                            <h3><i class="fas fa-lightbulb text-warning me-2"></i>Why CSS is Important</h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-eye text-primary me-2"></i>Visual Appeal</h4>
+                                        <p>CSS transforms plain HTML into beautiful, professional-looking websites that 
+                                        engage users and create positive impressions.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-users text-success me-2"></i>User Experience</h4>
+                                        <p>Good CSS creates intuitive navigation, readable content, and enjoyable interactions 
+                                        that keep users engaged and satisfied.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-mobile-alt text-info me-2"></i>Responsive Design</h4>
+                                        <p>CSS enables websites to work perfectly on all devices, from mobile phones to 
+                                        desktop computers, ensuring accessibility for everyone.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="importance-card">
+                                        <h4><i class="fas fa-code text-warning me-2"></i>Professional Development</h4>
+                                        <p>CSS skills are essential for front-end developers, designers, and anyone creating 
+                                        modern, professional websites.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Examples Section -->
+    <section class="examples-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5" data-aos="fade-up">Working Examples</h2>
+            
+            <!-- Animation Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>CSS Animation Demo</h3>
+                    <p>Hover over the box to see CSS animations in action:</p>
+                    <div class="animated-box">
+                        <div class="animation-demo">
+                            <div class="pulse-circle"></div>
+                            <div class="rotating-square"></div>
+                            <div class="bouncing-ball"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>CSS Code:</h4>
+                    <pre><code>.pulse-circle {
+    width: 50px;
+    height: 50px;
+    background: #007bff;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- Flexbox Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>Flexbox Layout Demo</h3>
+                    <p>This demonstrates responsive flexbox layouts:</p>
+                    <div class="flex-demo">
+                        <div class="flex-container">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                            <div class="flex-item">Item 4</div>
+                        </div>
+                        <div class="mt-3">
+                            <button onclick="toggleFlexDirection()" class="btn btn-outline-primary btn-sm">Toggle Direction</button>
+                            <button onclick="toggleFlexWrap()" class="btn btn-outline-success btn-sm">Toggle Wrap</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>CSS Code:</h4>
+                    <pre><code>.flex-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.flex-item {
+    padding: 20px;
+    background: #e9ecef;
+    border-radius: 5px;
+    min-width: 100px;
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- CSS Variables Example -->
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3>CSS Variables Demo</h3>
+                    <p>Change the theme colors using CSS custom properties:</p>
+                    <div class="theme-demo">
+                        <div class="theme-controls mb-3">
+                            <label>Primary Color:</label>
+                            <input type="color" id="primaryColor" value="#007bff" onchange="updateCSSVariable('--primary-color', this.value)">
+                            <label>Secondary Color:</label>
+                            <input type="color" id="secondaryColor" value="#6c757d" onchange="updateCSSVariable('--secondary-color', this.value)">
+                        </div>
+                        <div class="theme-preview">
+                            <button class="btn btn-primary me-2">Primary Button</button>
+                            <button class="btn btn-secondary">Secondary Button</button>
+                            <div class="theme-box mt-3">Preview Box</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h4>CSS Code:</h4>
+                    <pre><code>:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container text-center">
+            <h4 class="text-white mb-4">Khushi Gurung</h4>
+            <p class="text-light">BSc.IT Student | Full Stack Development Enthusiast</p>
+            <p class="text-light small">Created for CET138 – Full Stack Development Assignment 1</p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
